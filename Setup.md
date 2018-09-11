@@ -44,7 +44,6 @@ Create a systemd file:
 Enable and start:
 > systemctl enable secpass && systemctl start secpass
 
-
 ### From source
 
 Install prerequisites:
