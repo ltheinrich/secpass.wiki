@@ -7,10 +7,10 @@ Stop:
 > systemctl stop secpass
 
 Delete old binary and download new binary (replace VERSION-TAG with the latest version-tag):
-> rm secpass-linux-amd64 && wget https://lheinrich.de/secpass/releases/download/VERSION-TAG/secpass-linux-amd64
+> rm secpass-linux-amd64 && wget https://github.com/lheinrichde/secpass/releases/download/VERSION-TAG/secpass-linux-amd64
 
 Download resources.zip (replace VERSION-TAG with the latest version-tag):
-> wget https://lheinrich.de/secpass/releases/download/VERSION-TAG/resources.zip
+> wget https://github.com/lheinrichde/secpass/releases/download/VERSION-TAG/resources.zip
 
 Save config:
 > cp resources/config.json .
@@ -30,7 +30,7 @@ Start:
 ### From source
 
 Change directory:
-> cd /root/go/src/lheinrich.de
+> cd /root/go/src/lheinrich.de/lheinrich
 
 Stop:
 > systemctl stop secpass
@@ -45,7 +45,7 @@ Delete old files:
 > rm -rf secpass
 
 Clone repository:
-> git clone https://lheinrich.de/secpass
+> git clone https://lheinrich.de/lheinrich/secpass
 
 Replace config with old:
 > rm secpass/resources/config.json && mv config.json secpass/resources/config.json
