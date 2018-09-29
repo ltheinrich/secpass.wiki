@@ -7,10 +7,10 @@ Create directory:
 > mkdir /opt/secpass && cd /opt/secpass
 
 Download binary (replace VERSION-TAG with the latest version-tag):
-> wget https://lheinrich.de/secpass/releases/download/VERSION-TAG/secpass-linux-amd64
+> wget https://github.com/lheinrichde/secpass/releases/download/VERSION-TAG/secpass-linux-amd64
 
 Download resources.zip (replace VERSION-TAG with the latest version-tag):
-> wget https://lheinrich.de/secpass/releases/download/VERSION-TAG/resources.zip
+> wget https://github.com/lheinrichde/releases/download/VERSION-TAG/resources.zip
 
 Extract resources.zip and make the the file executable:
 > unzip resources.zip && rm resources.zip && chmod +x secpass-linux-amd64
@@ -49,11 +49,8 @@ Enable and start:
 Install prerequisites:
 > apt install git golang-go
 
-Create directory:
-> mkdir /root/go && mkdir /root/go/src && mkdir /root/go/src/lheinrich.de && cd /root/go/src/lheinrich.de
-
-Clone repository:
-> git clone https://lheinrich.de/secpass && cd secpass
+Get source code and switch directory:
+> go get -u lheinrich.de/lheinrich/secpass && cd /root/go/src/lheinrich.de/lheinrich/secpass
 
 Edit resources/config.json:
 > nano resources/config.json
@@ -72,7 +69,7 @@ Create a systemd file:
 `Type=simple`<br>
 `User=root`<br>
 `Group=root`<br>
-`WorkingDirectory=/root/go/src/lheinrich.de/secpass/`<br>
+`WorkingDirectory=/root/go/src/lheinrich.de/lheinrich/secpass/`<br>
 `ExecStart=/usr/bin/go run main.go`<br>
 `Restart=always`<br>
 `CapabilityBoundingSet=CAP_NET_BIND_SERVICE`<br>
