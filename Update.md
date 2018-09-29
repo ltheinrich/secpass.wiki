@@ -45,7 +45,7 @@ Delete old files:
 > rm -rf secpass
 
 Clone repository:
-> git clone https://lheinrich.de/lheinrich/secpass
+> go get -u lheinrich.de/lheinrich/secpass
 
 Replace config with old:
 > rm secpass/resources/config.json && mv config.json secpass/resources/config.json
