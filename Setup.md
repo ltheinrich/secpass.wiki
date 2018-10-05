@@ -50,7 +50,7 @@ Install prerequisites:
 > apt install git golang-go
 
 Get source code and switch directory:
-> go get -u lheinrich.de/lheinrich/secpass && cd /root/go/src/lheinrich.de/lheinrich/secpass
+> go get -u github.com/lheinrichde/secpass && cd /root/go/src/github.com/lheinrichde/secpass
 
 Edit resources/config.json:
 > nano resources/config.json
@@ -69,7 +69,7 @@ Create a systemd file:
 `Type=simple`<br>
 `User=root`<br>
 `Group=root`<br>
-`WorkingDirectory=/root/go/src/lheinrich.de/lheinrich/secpass/`<br>
+`WorkingDirectory=/root/go/src/github.com/lheinrichde/secpass/`<br>
 `ExecStart=/usr/bin/go run main.go`<br>
 `Restart=always`<br>
 `CapabilityBoundingSet=CAP_NET_BIND_SERVICE`<br>
