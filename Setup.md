@@ -70,7 +70,7 @@ Create a systemd file:
 `User=root`<br>
 `Group=root`<br>
 `WorkingDirectory=/root/go/src/github.com/lheinrichde/secpass/`<br>
-`ExecStart=/usr/bin/go run main.go`<br>
+`ExecStart=/usr/bin/go run cmd/secpass/secpass.go`<br>
 `Restart=always`<br>
 `CapabilityBoundingSet=CAP_NET_BIND_SERVICE`<br>
 `AmbientCapabilities=CAP_NET_BIND_SERVICE`<br>
